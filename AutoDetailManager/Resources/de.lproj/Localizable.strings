@@ -1,0 +1,177 @@
+/* Tabs */
+"tab.calendar" = "Kalender";
+"tab.customers" = "Kunden";
+"tab.plans" = "Pakete";
+"tab.settings" = "Einstellungen";
+
+/* Common */
+"common.save" = "Speichern";
+"common.cancel" = "Abbrechen";
+"common.edit" = "Bearbeiten";
+"common.done" = "Fertig";
+"common.none" = "Keine";
+"common.delete" = "Löschen";
+
+/* Calendar / Appointments */
+"calendar.empty" = "Keine Termine an diesem Tag";
+"appointment.new" = "Neuer Termin";
+"appointment.edit" = "Termin bearbeiten";
+"appointment.untitled" = "Termin";
+"appointment.details" = "Details";
+"appointment.title" = "Titel";
+"appointment.start" = "Beginn";
+"appointment.end" = "Ende";
+"appointment.status" = "Status";
+"appointment.customer" = "Kunde";
+"appointment.vehicle" = "Fahrzeug";
+"appointment.notes" = "Notizen";
+"appointment.services" = "Gewählte Pakete";
+"appointment.addService" = "Paket hinzufügen";
+
+/* Status */
+"status.scheduled" = "Geplant";
+"status.inProgress" = "In Arbeit";
+"status.completed" = "Erledigt";
+"status.cancelled" = "Storniert";
+
+/* Customers */
+"customers.empty" = "Noch keine Kunden";
+"customers.new" = "Neuer Kunde";
+"customers.edit" = "Kunde bearbeiten";
+"customers.contact" = "Kontakt";
+"customers.name" = "Name";
+"customers.phone" = "Telefon";
+"customers.email" = "E-Mail";
+"customers.address" = "Adresse";
+"customers.vehicles" = "Fahrzeuge";
+"customers.addVehicle" = "Fahrzeug hinzufügen";
+
+/* Vehicle */
+"vehicle.make" = "Marke";
+"vehicle.model" = "Modell";
+"vehicle.plate" = "Kennzeichen";
+"vehicle.color" = "Farbe";
+
+/* Plans */
+"plans.main" = "Hauptpakete";
+"plans.addons" = "Zusatzleistungen";
+"plans.new" = "Neues Paket";
+"plans.edit" = "Paket bearbeiten";
+"plans.name" = "Bezeichnung";
+"plans.description" = "Beschreibung";
+"plans.price" = "Preis (€)";
+"plans.isAddOn" = "Als Zusatzleistung";
+
+/* Photos */
+"photos.title" = "Fotos";
+"photos.manage" = "Fotos verwalten";
+"photos.missing" = "Noch zu fotografieren";
+"photos.allZones" = "Alle Bereiche";
+"photos.before" = "Vorher";
+"photos.after" = "Nachher";
+"photos.percent" = "%d %% dokumentiert";
+"photos.source" = "Quelle wählen";
+"photos.camera" = "Kamera";
+"photos.library" = "Mediathek";
+
+/* Car zones */
+"zone.frontExterior" = "Front (außen)";
+"zone.rearExterior" = "Heck (außen)";
+"zone.leftSide" = "Linke Seite";
+"zone.rightSide" = "Rechte Seite";
+"zone.roof" = "Dach";
+"zone.wheels" = "Räder / Felgen";
+"zone.engineBay" = "Motorraum";
+"zone.trunk" = "Kofferraum";
+"zone.interiorFront" = "Innenraum vorne";
+"zone.interiorRear" = "Innenraum hinten";
+"zone.dashboard" = "Armaturenbrett";
+
+/* Waiver */
+"waiver.title" = "Haftungsausschluss";
+"waiver.customer" = "Kunde";
+"waiver.text" = "Text";
+"waiver.signature" = "Unterschrift";
+"waiver.clear" = "Unterschrift löschen";
+"waiver.save" = "Unterschrieben speichern";
+"waiver.export" = "Als PDF exportieren";
+"waiver.signed" = "Unterschrieben";
+"waiver.unsigned" = "Noch nicht unterschrieben";
+"waiver.signedOn" = "Unterschrieben am";
+
+/* Invoice */
+"invoice.title" = "Rechnung";
+"invoice.preview" = "Rechnung anzeigen";
+"invoice.email" = "Rechnung per E-Mail senden";
+"invoice.billTo" = "Rechnung an";
+"invoice.vehicle" = "Fahrzeug";
+"invoice.date" = "Datum";
+"invoice.service" = "Leistung";
+"invoice.price" = "Preis";
+"invoice.total" = "Gesamt";
+"invoice.emailSubject" = "Ihre Rechnung";
+"invoice.emailBody" = "Sehr geehrte Kundin, sehr geehrter Kunde,\n\nim Anhang finden Sie Ihre Rechnung. Vielen Dank für Ihr Vertrauen.\n\nMit freundlichen Grüßen";
+
+/* Settings */
+"settings.create" = "Geschäftsdaten anlegen";
+"settings.business" = "Geschäftsdaten";
+"settings.businessName" = "Firmenname";
+"settings.owner" = "Inhaber";
+"settings.address" = "Adresse";
+"settings.phone" = "Telefon";
+"settings.email" = "E-Mail";
+"settings.invoiceFooter" = "Rechnungsfußzeile";
+"settings.taxNote" = "Hinweis (z. B. Kleinunternehmer §19 UStG)";
+"settings.waiverTemplate" = "Vorlage Haftungsausschluss";
+"settings.syncNote" = "Daten werden über iCloud automatisch zwischen iPhone und iPad synchronisiert.";
+
+/* Reminders / Notifications */
+"reminder.title" = "Erinnerung";
+"reminder.none" = "Keine";
+"reminder.0" = "Zum Zeitpunkt";
+"reminder.15" = "15 Minuten vorher";
+"reminder.30" = "30 Minuten vorher";
+"reminder.60" = "1 Stunde vorher";
+"reminder.120" = "2 Stunden vorher";
+"reminder.1440" = "1 Tag vorher";
+"notif.title" = "Anstehender Termin";
+"notif.body" = "Termin um %@ Uhr.";
+"notif.bodyNow" = "Termin jetzt um %@ Uhr.";
+
+/* Handover forms (FreshRide) */
+"handover.section" = "Übergabeprotokolle";
+"handover.annahme.title" = "Fahrzeugannahme";
+"handover.uebergabe.title" = "Fahrzeugübergabe";
+"handover.vehicleData" = "Fahrzeugdaten";
+"handover.declaration" = "Erklärung";
+"handover.consentTitle" = "Vorher-/Nachher-Aufnahmen";
+"handover.consent.publish" = "Veröffentlichung erlaubt";
+"handover.consent.documentation" = "Nur zur Dokumentation";
+"handover.consent.none" = "Keine Aufnahmen";
+"handover.notes" = "Anmerkungen (optional)";
+
+/* Annotation & form emailing */
+"annotate.title" = "Formular bearbeiten";
+"annotate.open" = "Mit Stift bearbeiten";
+"annotate.save" = "Sichern";
+"annotate.email" = "Per E-Mail";
+"handover.emailBoth" = "Unterschriebene Formulare per E-Mail";
+"handover.emailSubject" = "Ihre Übergabeprotokolle";
+"handover.emailBody" = "Sehr geehrte Kundin, sehr geehrter Kunde,\n\nim Anhang finden Sie die unterschriebenen Übergabeprotokolle.\n\nMit freundlichen Grüßen\nFreshRide Mobile Detailing";
+
+/* Calendar modes & actions */
+"calendar.mode.day" = "Tag";
+"calendar.mode.week" = "Woche";
+"calendar.mode.month" = "Monat";
+"calendar.today" = "Heute";
+
+/* Delete actions */
+"customers.delete" = "Kunde löschen";
+"customers.deleteConfirm" = "Diesen Kunden und alle zugehörigen Daten löschen?";
+"appointment.delete" = "Termin löschen";
+"appointment.deleteConfirm" = "Diesen Termin löschen?";
+
+/* 3D car photo model */
+"photos.carModel" = "3D-Fahrzeugmodell";
+"photos.stage" = "Phase";
+"photos.tapHint" = "Tippe auf einen Bereich, um ein Foto aufzunehmen. Gelb = fehlt, Grün = erledigt.";

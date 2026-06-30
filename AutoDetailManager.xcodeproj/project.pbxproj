@@ -1,0 +1,229 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1BC4384A1222447C9B16A7FC /* AutoDetailManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D8B51B7B55E48A4A923C486 /* AutoDetailManagerApp.swift */; };
+		96629CD8D4AD4BAABEF9155F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134CD25B268D4D3CB7D51546 /* Models.swift */; };
+		6190B1E1EF264BC28E33A097 /* PhotoCoverage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 552C6795012A4805B90BBB25 /* PhotoCoverage.swift */; };
+		F43D8D5D357C4BAE944C98BB /* PDFBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D1C5B5C28BB49CD855F8A00 /* PDFBuilder.swift */; };
+		C3E57DCEA830484A963CD809 /* UIHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E6FE559CC84F88BCDF62D3 /* UIHelpers.swift */; };
+		5D0F3984A62E4E3390E2BF98 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E157C381B7A4E92A32D1132 /* NotificationManager.swift */; };
+		9F120DF5D6AA4035B086298E /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E609F299C10149C1922138AC /* CalendarView.swift */; };
+		E36116088DE4497BB69A6907 /* AppointmentEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3553DB6F522E4EE682523317 /* AppointmentEditView.swift */; };
+		88FF0432A0A042599DD00E21 /* AppointmentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D19DCCE04D7547099CB37BD8 /* AppointmentDetailView.swift */; };
+		075D2265F5BF4D6BA61712AD /* PhotoCoverageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70B914AC5494536BE612BD5 /* PhotoCoverageView.swift */; };
+		E8E076809AF6486BAA839FC3 /* CarSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 489876149ACF4CC3B875BB57 /* CarSceneView.swift */; };
+		9010DB1F015D4C23B5539256 /* HandoverFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E67220A44644B39A5C33785 /* HandoverFormView.swift */; };
+		C97B7490EF6544DB83B8D17C /* PDFAnnotationEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7CD94BBA724A9987D6400E /* PDFAnnotationEditor.swift */; };
+		03967B39F4D34A339509E088 /* CustomersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1C1C2BC9CE430DA05EA86A /* CustomersView.swift */; };
+		88E4F0AE21844ED8B0B8F0E2 /* PlansAndSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C67C0EB51054365A0A4954B /* PlansAndSettingsView.swift */; };
+		54E5C5EE89794FD5A19DE929 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = EE3CA020DA9C4BF6AAC672C6 /* Localizable.strings */; };
+		8645FA8736E84EFEB83F0F33 /* CarModel.usdc in Resources */ = {isa = PBXBuildFile; fileRef = EE4BADB4E2DD4CCDB67B1020 /* CarModel.usdc */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5D8B51B7B55E48A4A923C486 /* AutoDetailManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AutoDetailManagerApp.swift"; sourceTree = "<group>"; };
+		134CD25B268D4D3CB7D51546 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models.swift"; sourceTree = "<group>"; };
+		552C6795012A4805B90BBB25 /* PhotoCoverage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoCoverage.swift"; sourceTree = "<group>"; };
+		0D1C5B5C28BB49CD855F8A00 /* PDFBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PDFBuilder.swift"; sourceTree = "<group>"; };
+		67E6FE559CC84F88BCDF62D3 /* UIHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIHelpers.swift"; sourceTree = "<group>"; };
+		6E157C381B7A4E92A32D1132 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationManager.swift"; sourceTree = "<group>"; };
+		E609F299C10149C1922138AC /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CalendarView.swift"; sourceTree = "<group>"; };
+		3553DB6F522E4EE682523317 /* AppointmentEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppointmentEditView.swift"; sourceTree = "<group>"; };
+		D19DCCE04D7547099CB37BD8 /* AppointmentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppointmentDetailView.swift"; sourceTree = "<group>"; };
+		B70B914AC5494536BE612BD5 /* PhotoCoverageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoCoverageView.swift"; sourceTree = "<group>"; };
+		489876149ACF4CC3B875BB57 /* CarSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CarSceneView.swift"; sourceTree = "<group>"; };
+		8E67220A44644B39A5C33785 /* HandoverFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HandoverFormView.swift"; sourceTree = "<group>"; };
+		3B7CD94BBA724A9987D6400E /* PDFAnnotationEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PDFAnnotationEditor.swift"; sourceTree = "<group>"; };
+		6F1C1C2BC9CE430DA05EA86A /* CustomersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CustomersView.swift"; sourceTree = "<group>"; };
+		2C67C0EB51054365A0A4954B /* PlansAndSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlansAndSettingsView.swift"; sourceTree = "<group>"; };
+		0591FA05A0C546FDBD53C276 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		14631D0B68014F38838E6D3F /* AutoDetailManager.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "AutoDetailManager.entitlements"; sourceTree = "<group>"; };
+		EE4BADB4E2DD4CCDB67B1020 /* CarModel.usdc */ = {isa = PBXFileReference; lastKnownFileType = file; name = CarModel.usdc; path = Resources/Models/CarModel.usdc; sourceTree = "<group>"; };
+		AFB9F97E582C4DC2A23C838A /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
+		53CA1A79B079405EB5B7E1FC /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		2B119FCB7794407890FF9361 /* AutoDetailManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AutoDetailManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		485A0F43E4FF4D84A7AC6FC5 /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B7FEF76845584B23A94DDDAE = {
+			isa = PBXGroup; children = ( 5DE521C2BA9E4B9992265D69 /* AutoDetailManager */, 5171649CCA084EE89A44FAA0 /* Products */, ); sourceTree = "<group>";
+		};
+		5DE521C2BA9E4B9992265D69 /* AutoDetailManager */ = {
+			isa = PBXGroup;
+			children = (
+				5D8B51B7B55E48A4A923C486 /* AutoDetailManagerApp.swift */,
+				3E0E693E7C98438996F7FEDB /* Models */,
+				A01286EB24F54F179D0DEDFE /* Views */,
+				90AF7FE2134F441496DB6098 /* Helpers */,
+				EAE3168BCD8F4C429E9943A3 /* Resources */,
+				0591FA05A0C546FDBD53C276 /* Info.plist */,
+				14631D0B68014F38838E6D3F /* AutoDetailManager.entitlements */,
+			);
+			path = AutoDetailManager; sourceTree = "<group>";
+		};
+		3E0E693E7C98438996F7FEDB /* Models */ = {
+			isa = PBXGroup; children = (
+				134CD25B268D4D3CB7D51546 /* Models.swift */,
+			); path = Models; sourceTree = "<group>";
+		};
+		A01286EB24F54F179D0DEDFE /* Views */ = {
+			isa = PBXGroup; children = (
+				E609F299C10149C1922138AC /* CalendarView.swift */,
+				3553DB6F522E4EE682523317 /* AppointmentEditView.swift */,
+				D19DCCE04D7547099CB37BD8 /* AppointmentDetailView.swift */,
+				B70B914AC5494536BE612BD5 /* PhotoCoverageView.swift */,
+				489876149ACF4CC3B875BB57 /* CarSceneView.swift */,
+				8E67220A44644B39A5C33785 /* HandoverFormView.swift */,
+				3B7CD94BBA724A9987D6400E /* PDFAnnotationEditor.swift */,
+				6F1C1C2BC9CE430DA05EA86A /* CustomersView.swift */,
+				2C67C0EB51054365A0A4954B /* PlansAndSettingsView.swift */,
+			); path = Views; sourceTree = "<group>";
+		};
+		90AF7FE2134F441496DB6098 /* Helpers */ = {
+			isa = PBXGroup; children = (
+				552C6795012A4805B90BBB25 /* PhotoCoverage.swift */,
+				0D1C5B5C28BB49CD855F8A00 /* PDFBuilder.swift */,
+				67E6FE559CC84F88BCDF62D3 /* UIHelpers.swift */,
+				6E157C381B7A4E92A32D1132 /* NotificationManager.swift */,
+			); path = Helpers; sourceTree = "<group>";
+		};
+		EAE3168BCD8F4C429E9943A3 /* Resources */ = {
+			isa = PBXGroup; children = ( EE3CA020DA9C4BF6AAC672C6 /* Localizable.strings */, EE4BADB4E2DD4CCDB67B1020 /* CarModel.usdc */, ); path = Resources; sourceTree = "<group>";
+		};
+		5171649CCA084EE89A44FAA0 /* Products */ = {
+			isa = PBXGroup; children = ( 2B119FCB7794407890FF9361 /* AutoDetailManager.app */, ); name = Products; sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D261E7B300AD4B1092EDE588 /* AutoDetailManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFD41F53459648FA8226006D /* Build configuration list for PBXNativeTarget "AutoDetailManager" */;
+			buildPhases = ( 2CE39DA9D45C4D4FA735D88F /* Sources */, 485A0F43E4FF4D84A7AC6FC5 /* Frameworks */, FA83E8A0B28C4575B29C44CA /* Resources */, );
+			buildRules = ( );
+			dependencies = ( );
+			name = AutoDetailManager; productName = AutoDetailManager;
+			productReference = 2B119FCB7794407890FF9361 /* AutoDetailManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		553FFBA6A00B4FDE810DD0DD /* Project object */ = {
+			isa = PBXProject;
+			attributes = { LastSwiftUpdateCheck = 1540; LastUpgradeCheck = 1540; TargetAttributes = { D261E7B300AD4B1092EDE588 = { CreatedOnToolsVersion = 15.4; }; }; };
+			buildConfigurationList = 43B064DE1596472488617C28 /* Build configuration list for PBXProject "AutoDetailManager" */;
+			compatibilityVersion = "Xcode 14.0"; developmentRegion = de; hasScannedForEncodings = 0;
+			knownRegions = ( de, en, Base, );
+			mainGroup = B7FEF76845584B23A94DDDAE; productRefGroup = 5171649CCA084EE89A44FAA0 /* Products */;
+			projectDirPath = ""; projectRoot = "";
+			targets = ( D261E7B300AD4B1092EDE588 /* AutoDetailManager */, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA83E8A0B28C4575B29C44CA /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ( 54E5C5EE89794FD5A19DE929 /* Localizable.strings in Resources */, 8645FA8736E84EFEB83F0F33 /* CarModel.usdc in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2CE39DA9D45C4D4FA735D88F /* Sources */ = {
+			isa = PBXSourcesBuildPhase; buildActionMask = 2147483647;
+			files = (
+				1BC4384A1222447C9B16A7FC /* AutoDetailManagerApp.swift in Sources */,
+				96629CD8D4AD4BAABEF9155F /* Models.swift in Sources */,
+				6190B1E1EF264BC28E33A097 /* PhotoCoverage.swift in Sources */,
+				F43D8D5D357C4BAE944C98BB /* PDFBuilder.swift in Sources */,
+				C3E57DCEA830484A963CD809 /* UIHelpers.swift in Sources */,
+				5D0F3984A62E4E3390E2BF98 /* NotificationManager.swift in Sources */,
+				9F120DF5D6AA4035B086298E /* CalendarView.swift in Sources */,
+				E36116088DE4497BB69A6907 /* AppointmentEditView.swift in Sources */,
+				88FF0432A0A042599DD00E21 /* AppointmentDetailView.swift in Sources */,
+				075D2265F5BF4D6BA61712AD /* PhotoCoverageView.swift in Sources */,
+				E8E076809AF6486BAA839FC3 /* CarSceneView.swift in Sources */,
+				9010DB1F015D4C23B5539256 /* HandoverFormView.swift in Sources */,
+				C97B7490EF6544DB83B8D17C /* PDFAnnotationEditor.swift in Sources */,
+				03967B39F4D34A339509E088 /* CustomersView.swift in Sources */,
+				88E4F0AE21844ED8B0B8F0E2 /* PlansAndSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		EE3CA020DA9C4BF6AAC672C6 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = ( AFB9F97E582C4DC2A23C838A /* de */, 53CA1A79B079405EB5B7E1FC /* en */, );
+			name = Localizable.strings; sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		8502BD5B44164E2883006D44 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = { DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		552C00B651F142B3AA8A73D3 /* Release */ = { isa = XCBuildConfiguration; buildSettings = { DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		696CC0AE2E594E888960895F /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AutoDetailManager/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = AutoDetailManager/AutoDetailManager.entitlements;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yousef.freshride;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_PACKAGE_TYPE = APPL;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+			}; name = Debug; };
+		6907F088B2DA484D992DD2B3 /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AutoDetailManager/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = AutoDetailManager/AutoDetailManager.entitlements;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yousef.freshride;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_PACKAGE_TYPE = APPL;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+			}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43B064DE1596472488617C28 /* Build configuration list for PBXProject "AutoDetailManager" */ = { isa = XCConfigurationList; buildConfigurations = ( 8502BD5B44164E2883006D44 /* Debug */, 552C00B651F142B3AA8A73D3 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CFD41F53459648FA8226006D /* Build configuration list for PBXNativeTarget "AutoDetailManager" */ = { isa = XCConfigurationList; buildConfigurations = ( 696CC0AE2E594E888960895F /* Debug */, 6907F088B2DA484D992DD2B3 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 553FFBA6A00B4FDE810DD0DD /* Project object */;
+}

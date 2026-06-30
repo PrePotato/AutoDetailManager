@@ -1,0 +1,177 @@
+/* Tabs */
+"tab.calendar" = "Calendar";
+"tab.customers" = "Customers";
+"tab.plans" = "Plans";
+"tab.settings" = "Settings";
+
+/* Common */
+"common.save" = "Save";
+"common.cancel" = "Cancel";
+"common.edit" = "Edit";
+"common.done" = "Done";
+"common.none" = "None";
+"common.delete" = "Delete";
+
+/* Calendar / Appointments */
+"calendar.empty" = "No appointments on this day";
+"appointment.new" = "New Appointment";
+"appointment.edit" = "Edit Appointment";
+"appointment.untitled" = "Appointment";
+"appointment.details" = "Details";
+"appointment.title" = "Title";
+"appointment.start" = "Start";
+"appointment.end" = "End";
+"appointment.status" = "Status";
+"appointment.customer" = "Customer";
+"appointment.vehicle" = "Vehicle";
+"appointment.notes" = "Notes";
+"appointment.services" = "Selected Plans";
+"appointment.addService" = "Add Plan";
+
+/* Status */
+"status.scheduled" = "Scheduled";
+"status.inProgress" = "In Progress";
+"status.completed" = "Completed";
+"status.cancelled" = "Cancelled";
+
+/* Customers */
+"customers.empty" = "No customers yet";
+"customers.new" = "New Customer";
+"customers.edit" = "Edit Customer";
+"customers.contact" = "Contact";
+"customers.name" = "Name";
+"customers.phone" = "Phone";
+"customers.email" = "Email";
+"customers.address" = "Address";
+"customers.vehicles" = "Vehicles";
+"customers.addVehicle" = "Add Vehicle";
+
+/* Vehicle */
+"vehicle.make" = "Make";
+"vehicle.model" = "Model";
+"vehicle.plate" = "License Plate";
+"vehicle.color" = "Color";
+
+/* Plans */
+"plans.main" = "Main Plans";
+"plans.addons" = "Add-ons";
+"plans.new" = "New Plan";
+"plans.edit" = "Edit Plan";
+"plans.name" = "Name";
+"plans.description" = "Description";
+"plans.price" = "Price (€)";
+"plans.isAddOn" = "As add-on";
+
+/* Photos */
+"photos.title" = "Photos";
+"photos.manage" = "Manage Photos";
+"photos.missing" = "Still to photograph";
+"photos.allZones" = "All Zones";
+"photos.before" = "Before";
+"photos.after" = "After";
+"photos.percent" = "%d %% documented";
+"photos.source" = "Choose source";
+"photos.camera" = "Camera";
+"photos.library" = "Library";
+
+/* Car zones */
+"zone.frontExterior" = "Front (exterior)";
+"zone.rearExterior" = "Rear (exterior)";
+"zone.leftSide" = "Left side";
+"zone.rightSide" = "Right side";
+"zone.roof" = "Roof";
+"zone.wheels" = "Wheels / Rims";
+"zone.engineBay" = "Engine bay";
+"zone.trunk" = "Trunk";
+"zone.interiorFront" = "Interior front";
+"zone.interiorRear" = "Interior rear";
+"zone.dashboard" = "Dashboard";
+
+/* Waiver */
+"waiver.title" = "Liability Waiver";
+"waiver.customer" = "Customer";
+"waiver.text" = "Text";
+"waiver.signature" = "Signature";
+"waiver.clear" = "Clear signature";
+"waiver.save" = "Save signed";
+"waiver.export" = "Export as PDF";
+"waiver.signed" = "Signed";
+"waiver.unsigned" = "Not signed yet";
+"waiver.signedOn" = "Signed on";
+
+/* Invoice */
+"invoice.title" = "Invoice";
+"invoice.preview" = "View Invoice";
+"invoice.email" = "Email Invoice";
+"invoice.billTo" = "Bill to";
+"invoice.vehicle" = "Vehicle";
+"invoice.date" = "Date";
+"invoice.service" = "Service";
+"invoice.price" = "Price";
+"invoice.total" = "Total";
+"invoice.emailSubject" = "Your invoice";
+"invoice.emailBody" = "Dear customer,\n\nplease find your invoice attached. Thank you for your business.\n\nKind regards";
+
+/* Settings */
+"settings.create" = "Create business profile";
+"settings.business" = "Business Details";
+"settings.businessName" = "Business name";
+"settings.owner" = "Owner";
+"settings.address" = "Address";
+"settings.phone" = "Phone";
+"settings.email" = "Email";
+"settings.invoiceFooter" = "Invoice footer";
+"settings.taxNote" = "Note (e.g. small business §19 UStG)";
+"settings.waiverTemplate" = "Waiver template";
+"settings.syncNote" = "Data syncs automatically between iPhone and iPad via iCloud.";
+
+/* Reminders / Notifications */
+"reminder.title" = "Reminder";
+"reminder.none" = "None";
+"reminder.0" = "At time of appointment";
+"reminder.15" = "15 minutes before";
+"reminder.30" = "30 minutes before";
+"reminder.60" = "1 hour before";
+"reminder.120" = "2 hours before";
+"reminder.1440" = "1 day before";
+"notif.title" = "Upcoming appointment";
+"notif.body" = "Appointment at %@.";
+"notif.bodyNow" = "Appointment now at %@.";
+
+/* Handover forms (FreshRide) */
+"handover.section" = "Handover Forms";
+"handover.annahme.title" = "Vehicle Check-In";
+"handover.uebergabe.title" = "Vehicle Check-Out";
+"handover.vehicleData" = "Vehicle Details";
+"handover.declaration" = "Declaration";
+"handover.consentTitle" = "Before/After Photos";
+"handover.consent.publish" = "Publishing allowed";
+"handover.consent.documentation" = "Documentation only";
+"handover.consent.none" = "No photos";
+"handover.notes" = "Notes (optional)";
+
+/* Annotation & form emailing */
+"annotate.title" = "Edit Form";
+"annotate.open" = "Annotate with Pencil";
+"annotate.save" = "Save";
+"annotate.email" = "Email";
+"handover.emailBoth" = "Email signed forms";
+"handover.emailSubject" = "Your handover forms";
+"handover.emailBody" = "Dear customer,\n\nplease find your signed handover forms attached.\n\nKind regards\nFreshRide Mobile Detailing";
+
+/* Calendar modes & actions */
+"calendar.mode.day" = "Day";
+"calendar.mode.week" = "Week";
+"calendar.mode.month" = "Month";
+"calendar.today" = "Today";
+
+/* Delete actions */
+"customers.delete" = "Delete customer";
+"customers.deleteConfirm" = "Delete this customer and all related data?";
+"appointment.delete" = "Delete appointment";
+"appointment.deleteConfirm" = "Delete this appointment?";
+
+/* 3D car photo model */
+"photos.carModel" = "3D Car Model";
+"photos.stage" = "Stage";
+"photos.tapHint" = "Tap a zone to take a photo. Yellow = missing, green = done.";
